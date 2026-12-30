@@ -66,9 +66,9 @@ export const resumeData: ResumeData = {
     linkedin: "linkedin.com/in/xckev",
     github: "github.com/xckev",
     abouts: [
-      "Member of Technical Staff Intern at OpenAI",
+      "Incoming engineer at SpaceX Super Intelligence",
+      "Interested in building AI/ML products and systems",
       "USACO Gold Division and 2x AIME Qualifier",
-      "Interested in AI/ML research and startups",
       "DJ for local college events, bars, and nightclubs"
     ],
   },
